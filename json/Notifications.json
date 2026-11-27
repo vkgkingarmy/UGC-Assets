@@ -1,0 +1,15 @@
+[
+  {
+    "id": 2,
+    "title": "New objects added",
+    "message": "20 new objects are now in the New tab.",
+    "date": "2026-11-27"
+  },
+  {
+    "id": 1,
+    "title": "Welcome",
+    "message": "Join our Discord for updates.",
+    "date": "2026-11-20",
+    "link": "https://discord.gg/MJEsKT4U6Z"
+  }
+]
