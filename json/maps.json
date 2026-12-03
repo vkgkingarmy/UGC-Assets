@@ -156,11 +156,11 @@
       "title": "VKG ADMIN Test",
       "image": "https://raw.githubusercontent.com/vkgkingarmy/UGC-Assets/refs/heads/main/IMGS/Map-Code-Website-Imgs/OB55/VKG-ADMIN9.png",
       "category": ["home", "idk"],
-      "description": "All Features Unlocked! Explore, test, and enjoy everything this map has to offer. Available only in India. 🎯⚡",
+      "description": "All Features Unlocked! Explore, test, and enjoy everything this map has to offer. Available only in India And US. 🎯⚡",
       "servers": {
         "ind": "#6A06B0",
-        "oth1": "Available only in India",
-        "oth2": "Available only in India"
+        "oth1": "Available only in India And US",
+        "oth2": "#B10K60"
       },
       "links": {
         "youtube": "https://youtube.com/@VKG_CRAFTLAND",
