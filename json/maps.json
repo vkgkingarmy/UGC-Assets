@@ -293,5 +293,34 @@
       "id": "7Cn7tEMcBow",
       "live": false
     }
+  ],
+  "schedule": [
+    {
+      "id": "live-stream-1",
+      "title": "VKG Craftland Live Stream",
+      "description": "Join us live for new maps, codes and community games.",
+      "start": "2026-12-20T20:00:00+05:30",
+      "duration": 90,
+      "image": "https://img.youtube.com/vi/4GQkznpTnLU/hqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=4GQkznpTnLU"
+    },
+    {
+      "id": "advance-server-live",
+      "title": "Free Fire Advance Server Live",
+      "description": "Exploring the latest Advance Server Craftland features live.",
+      "start": "2026-12-23T19:00:00+05:30",
+      "duration": 120,
+      "image": "https://img.youtube.com/vi/yVmz0MJG9Z4/hqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=yVmz0MJG9Z4"
+    },
+    {
+      "id": "craftland-tutorial-live",
+      "title": "Craftland Tutorial Session",
+      "description": "Learn how to build and publish your own Craftland map.",
+      "start": "2026-12-27T18:00:00+05:30",
+      "duration": 60,
+      "image": "https://img.youtube.com/vi/7Cn7tEMcBow/hqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=7Cn7tEMcBow"
+    }
   ]
 }
